@@ -1,0 +1,34 @@
+{
+  "packId": "example.measurement",
+  "version": "1.0.0",
+  "type": "DOMAIN",
+  "provenance": {
+    "authority": "illustrative-original-content",
+    "purpose": "public-format-example",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "CARM’INK SEE — Cognitive Packs contributors"
+  },
+  "ontologyProfileDependencies": [],
+  "requiredCapabilityClasses": [],
+  "verificationExpectations": [],
+  "constraints": {
+    "sector": "default",
+    "security": "CORE_IAM_AND_POLICY",
+    "competence": "NOT_GRANTED_BY_PACK",
+    "constitutionalOverride": "FORBIDDEN"
+  },
+  "content": [
+    {
+      "itemKey": "knowledge.measurement.unit",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A physical measurement normally combines a numerical magnitude with a unit. Before comparing measurements, confirm that their quantities and units are compatible. If units differ, convert them using an appropriate conversion or explain why comparison is not justified.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    }
+  ]
+}
