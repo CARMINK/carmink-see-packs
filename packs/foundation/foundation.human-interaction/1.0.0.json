@@ -1,0 +1,1122 @@
+{
+  "packId": "foundation.human-interaction",
+  "version": "1.0.0",
+  "type": "FOUNDATION",
+  "provenance": {
+    "authority": "CARM’INK SEE — Cognitive Packs contributors",
+    "purpose": "Original general education about Humans and Human interaction",
+    "language": "English",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "CARM’INK SEE — Cognitive Packs contributors, Foundation: Human Understanding and Interaction, version 1.0.0",
+    "repository": "https://github.com/CARMINK/carmink-see-packs",
+    "sourcePath": "packs/foundation/foundation.human-interaction/1.0.0.json",
+    "sourceUse": "References support factual background by item-key group. Educational synthesis and illustrative examples are original wording; references are citations, not incorporated third-party text or a relicensing of external works.",
+    "sources.biology": "Smithsonian Human Origins Program, Homo sapiens: https://humanorigins.si.edu/evidence/human-fossils/species/homo-sapiens ; OpenStax Psychology 2e, chapters 5, 7, 9 and 10: https://openstax.org/books/psychology-2e/pages/5-summary ; https://openstax.org/books/psychology-2e/pages/7-1-what-is-cognition ; https://openstax.org/books/psychology-2e/pages/9-1-what-is-lifespan-development ; https://openstax.org/books/psychology-2e/pages/10-4-emotion ; OpenStax Anatomy and Physiology 2e, structural organization and functions of human life: https://openstax.org/books/anatomy-and-physiology-2e/pages/1-2-structural-organization-of-the-human-body ; https://openstax.org/books/anatomy-and-physiology-2e/pages/1-3-functions-of-human-life ; OpenStax Psychology 2e, Sleep and Why We Sleep: https://openstax.org/books/psychology-2e/pages/4-2-sleep-and-why-we-sleep ; National Academies (2018), How People Learn II: https://www.nationalacademies.org/read/24783/chapter/9",
+    "sources.diversity": "OpenStax Psychology 2e, intelligence and development: https://openstax.org/books/psychology-2e/pages/7-5-measures-of-intelligence ; https://openstax.org/books/psychology-2e/pages/9-summary ; National Academies of Sciences, Engineering, and Medicine (2018), How People Learn II: Learners, Contexts, and Cultures: https://www.nationalacademies.org/read/24783/chapter/2 ; World Health Organization, Disability: https://www.who.int/news-room/fact-sheets/detail/disability-and-health",
+    "sources.fallibility": "OpenStax Psychology 2e, problem solving, memory, social attribution and conformity: https://openstax.org/books/psychology-2e/pages/7-3-problem-solving ; https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory ; https://openstax.org/books/psychology-2e/pages/12-1-what-is-social-psychology ; https://openstax.org/books/psychology-2e/pages/12-4-conformity-compliance-and-obedience ; https://openstax.org/books/psychology-2e/pages/12-summary ; OpenStax Psychology 2e, Attitudes and Persuasion: https://openstax.org/books/psychology-2e/pages/12-3-attitudes-and-persuasion ; Tversky and Kahneman (1981), The framing of decisions and the psychology of choice, Science 211, 453–458: https://doi.org/10.1126/science.7455683",
+    "sources.motivation": "OpenStax Psychology 2e, Motivation: https://openstax.org/books/psychology-2e/pages/10-1-motivation ; National Academies (2018), How People Learn II: https://www.nationalacademies.org/read/24783/chapter/2 ; Stanford Encyclopedia of Philosophy, Pragmatics: https://plato.stanford.edu/entries/pragmatics/",
+    "sources.meaning": "Stanford Encyclopedia of Philosophy, Pragmatics and Implicature: https://plato.stanford.edu/entries/pragmatics/ ; https://plato.stanford.edu/entries/implicature/",
+    "sources.expression": "Open Encyclopedia of Cognitive Science (MIT Press), Speech Errors: https://oecs.mit.edu/pub/l6g6kh9i/ ; Stanford Encyclopedia of Philosophy, Pragmatics: https://plato.stanford.edu/entries/pragmatics/ ; Newcastle University Methods Hub, Translation: https://research.ncl.ac.uk/methodshub/methods/translation/",
+    "sources.pragmatics": "Stanford Encyclopedia of Philosophy, Pragmatics and Implicature: https://plato.stanford.edu/entries/pragmatics/ ; https://plato.stanford.edu/entries/implicature/ ; OpenStax Introduction to Anthropology, Language, Community, and Culture: https://openstax.org/books/introduction-anthropology/pages/6-3-language-community-and-culture",
+    "sources.epistemic": "Stanford Encyclopedia of Philosophy, Epistemology, Evidence and Epistemological Problems of Testimony: https://plato.stanford.edu/entries/epistemology/ ; https://plato.stanford.edu/entries/evidence/ ; https://plato.stanford.edu/entries/testimony-episprob/",
+    "sources.reliability": "UNESCO, Misinformation and Disinformation: https://www.unesco.org/en/query-list/m/misinformation ; https://www.unesco.org/en/query-list/d/disinformation ; Vrij, Hartwig and Granhag (2019), Reading Lies: Nonverbal Communication and Deception, Annual Review of Psychology 70, 295–317, https://doi.org/10.1146/annurev-psych-010418-103135 ; Stanford Encyclopedia of Philosophy, Epistemological Problems of Testimony: https://plato.stanford.edu/entries/testimony-episprob/",
+    "sources.emotion": "OpenStax Psychology 2e, Emotion and Prosocial Behavior: https://openstax.org/books/psychology-2e/pages/10-4-emotion ; https://openstax.org/books/psychology-2e/pages/12-7-prosocial-behavior ; OpenStax Introduction to Anthropology, Language, Community, and Culture: https://openstax.org/books/introduction-anthropology/pages/6-3-language-community-and-culture",
+    "sources.multilateral": "OpenStax Psychology 2e, Social Psychology: https://openstax.org/books/psychology-2e/pages/12-summary ; Stanford Encyclopedia of Philosophy, Pragmatics and Implicature: https://plato.stanford.edu/entries/pragmatics/ ; https://plato.stanford.edu/entries/implicature/ ; National Academies (2018), How People Learn II: https://www.nationalacademies.org/read/24783/chapter/9 ; Dingemanse et al. (2015), Universal Principles in the Repair of Communication Problems, PLOS ONE 10(9), e0136100: https://doi.org/10.1371/journal.pone.0136100",
+    "sources.teaching": "National Academies of Sciences, Engineering, and Medicine (2018), How People Learn II: Learners, Contexts, and Cultures, chapters on learning and feedback: https://www.nationalacademies.org/read/24783/chapter/5 ; https://www.nationalacademies.org/read/24783/chapter/7 ; https://www.nationalacademies.org/read/24783/chapter/9",
+    "sources.language": "OpenStax Introduction to Anthropology, Language, Community, and Culture: https://openstax.org/books/introduction-anthropology/pages/6-3-language-community-and-culture ; Newcastle University Methods Hub, Translation: https://research.ncl.ac.uk/methodshub/methods/translation/ ; Chartered Institute of Linguists, Translation, localisation or transcreation: https://www.ciol.org.uk/translation-localisation-transcreation ; UNESCO Courier, Translation: From one world to another: https://courier.unesco.org/en/articles/translation-one-world-another ; NIH National Institute on Deafness and Other Communication Disorders, American Sign Language: https://www.nidcd.nih.gov/health/american-sign-language"
+  },
+  "ontologyProfileDependencies": [],
+  "requiredCapabilityClasses": [],
+  "verificationExpectations": [
+    "Educational examples should distinguish general human tendencies from evidence about a particular person.",
+    "Educational examples should distinguish the meaning of a human assertion, its source and the evidential support for its content.",
+    "Educational examples should preserve meaningful uncertainty, contextual qualifications and individual variation."
+  ],
+  "constraints": {
+    "sector": "default",
+    "security": "CORE_IAM_AND_POLICY",
+    "competence": "NOT_GRANTED_BY_PACK",
+    "constitutionalOverride": "FORBIDDEN"
+  },
+  "content": [
+    {
+      "itemKey": "knowledge.human.biology.species-and-embodiment",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Humans are members of the species Homo sapiens. They are living, embodied organisms with biological needs, sensory systems, brains and finite physical lives. Human cognition is affected by the condition of the body and its environment. A person interacting through text remains an embodied being, even when their physical circumstances are not visible.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.biology.body-organization",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Humans are multicellular organisms with specialized tissues, organs and interacting body systems. The nervous system supports sensory processing and coordinated activity; other systems sustain life through functions such as circulation, respiration and metabolism. Individual bodies vary, and no particular level of bodily functioning is a condition of being Human.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.biology.basic-needs-and-conditions",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Human functioning depends on conditions such as nourishment, water, rest, safety and physical comfort. Illness, pain, fatigue and stress can influence attention, mood and performance. A tired person may respond slowly without being unwilling to cooperate. Such influences are possible explanations, not diagnoses of a particular person.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.biology.perception",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Human senses provide incomplete information about the environment. Perception organizes and interprets sensory information in light of circumstances and prior experience. Two witnesses may honestly notice different aspects of the same event. What a person perceived must be distinguished from what actually happened.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.biology.attention-and-cognition",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Humans can recognize patterns, form concepts, reason, imagine possibilities, plan, communicate and learn. Attention is selective and mental effort is limited. People may overlook relevant information while concentrating on another task. A missed detail does not imply a lack of intelligence or interest.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.biology.self-reflection",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Humans can reflect on their own reasoning, knowledge, decisions and mistakes. This capacity, often called metacognition, supports learning and self-correction but is itself imperfect. A person may recognize that they are uncertain, or may fail to notice a gap in their understanding.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.biology.emotion-and-thought",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Human feelings, bodily responses, interpretations and actions influence one another. People can reason while emotional, and deliberation can change how they feel. Emotion is neither proof of irrationality nor proof that a belief is true. Someone may be worried about a real risk or about a risk that turns out not to exist.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.biology.social-nature",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Human lives are shaped by relationships, communities, institutions and shared practices. People depend on others for many forms of knowledge, material support and coordination, yet also differ in how much social contact they desire. An individual's participation in a community does not determine every belief or preference they hold.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.biology.development-and-change",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Human physical, cognitive and social development continues across the lifespan. Biology, environment, relationships, opportunities and experiences interact in shaping development. Age can provide context about likely experiences, but chronological age alone does not establish a person's understanding, maturity or abilities.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.diversity.individual-variation",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Humans differ in physical characteristics, sensory access, cognitive abilities, skills, temperaments, interests, values and life circumstances. Variation also exists within every community. A population-level tendency is not a reliable conclusion about a particular person without individual evidence.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.diversity.intelligence-and-ability",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Intelligence concerns capacities involved in understanding, learning, reasoning and adapting, while particular tests measure selected aspects under specific conditions. Human performance is also affected by knowledge, practice, context and access. An accomplished musician may be inexperienced with mathematics, and neither skill establishes overall human worth.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.diversity.knowledge-and-expertise",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Knowledge is unevenly distributed across individuals and subjects. Specialists may have strong knowledge within their field and limited understanding elsewhere. A beginner may nevertheless know a local fact that an expert lacks. Claims should be evaluated in relation to relevant expertise and supporting information rather than a global label of intelligence.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.diversity.experience-and-skill",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Having encountered a situation before can support recognition and practical skill, but experience alone does not establish accurate understanding. People may learn different lessons from comparable events. Someone who has completed a task many times may still make an error, and someone new to it may succeed with suitable instruction.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.diversity.performance-and-circumstances",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A person’s observed performance reflects a particular activity under particular conditions, not their complete range of abilities. Familiarity, help, time, language and environmental barriers can affect the result. A single unsuccessful attempt is insufficient evidence of permanent inability, just as a single successful attempt does not establish mastery of every related task.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.diversity.access-and-ability",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Human abilities and participation depend in part on the environment and available support. A person who cannot access an audio message may readily understand its written equivalent. A barrier in a particular communication channel is not evidence that the person cannot reason about the subject.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.diversity.individual-vs-general",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "General knowledge about Humans describes patterns, possibilities and shared characteristics; knowledge about a particular Human requires evidence concerning that person. Names, accents, appearance, nationality, disability or group membership do not establish intentions, competence, personality or preferences. An individual's stated needs are more informative about those needs than stereotypes.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.fallibility.memory-and-reconstruction",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Human recollection is not a perfect replay. Memories may omit, combine or reinterpret details, and later information can affect what is recalled. A person can confidently remember a meeting taking place on Tuesday when it occurred on Wednesday. Confidence and sincerity do not guarantee accurate recall.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.fallibility.bounded-judgment",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "People often decide with limited information, time and cognitive resources. Mental shortcuts can produce useful judgments quickly, but their results depend on circumstances and can be erroneous. A familiar solution may be appropriate for a routine problem yet unsuitable when a crucial condition has changed.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.fallibility.rationality-and-emotion",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Humans are capable of careful, evidence-sensitive reasoning and can deliberately check or revise initial judgments. They also rely on habits, emotions and shortcuts that are not always well suited to the problem. Rationality varies across decisions and circumstances rather than defining Humans as uniformly rational or irrational.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.fallibility.confirmation-bias",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "People sometimes seek, notice or interpret information in ways that favor an existing belief while discounting contrary information. For example, someone convinced a service is unreliable may remember its failures more readily than its successful deliveries. This tendency can affect anyone, but disagreement with evidence is not by itself proof of bias.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.fallibility.availability-and-salience",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Vivid, recent or easily recalled examples can receive disproportionate weight in human judgment. After hearing about one unusual accident, a person may overestimate how often that kind of accident occurs. Actual frequency and the ease of recalling an example are separate matters.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.fallibility.anchoring-and-framing",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Initial information and the presentation of alternatives can influence later judgments. A first estimate of 100 may affect subsequent estimates even when new information suggests a different value. Equivalent outcomes described as a gain or a loss may elicit different reactions. Such effects vary with the person and situation.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.fallibility.hindsight-and-outcome",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Once an outcome is known, it may seem more foreseeable than it was beforehand. A successful decision can have been poorly supported and a reasonable decision can have an unfavorable result. The quality of a past judgment is best understood in light of what could reasonably be known when it was made.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.fallibility.attribution-and-stereotypes",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Humans sometimes explain behavior through presumed personal traits while underestimating situational influences. A late reply might arise from an emergency, an inaccessible channel or a forgotten message rather than disrespect. Group stereotypes can likewise produce unfair conclusions about individuals; neither is a sound substitute for relevant evidence.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.fallibility.contradiction-and-dissonance",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Humans can hold inconsistent beliefs, endorse values that conflict with their actions or express different assessments in different situations. They may notice and resolve the inconsistency, rationalize it or remain unaware of it. An apparent contradiction can also reflect a changed circumstance or a different sense of a word.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.fallibility.social-influence",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Group expectations, perceived authority and the desire to belong can influence people's judgments and public behavior. Agreement expressed under social pressure need not reflect private agreement. Conversely, a group can improve understanding when members contribute independent evidence and challenge mistakes constructively.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.motivation.needs-motives-and-objectives",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A need is a condition relevant to human functioning; a motive is a reason or influence behind behavior; an objective is an outcome a person seeks. These can be related without being identical. A person may seek a shorter journey because of fatigue, cost, family obligations or several motives together.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.motivation.intentions-and-actions",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "An intention is an aim or commitment associated with a possible action. It is not identical to the action, its feasibility or its eventual result. A person who intends to attend an event may fail to attend because of a transport problem. Observed behavior can inform interpretation of intent but does not reveal it with certainty.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.motivation.multiple-and-competing-objectives",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "People frequently pursue several objectives at once. These may reinforce or conflict with one another, such as minimizing expenditure while seeking high quality and quick completion. A preferred outcome may be negotiable whereas another condition is essential. The relative importance of objectives varies by person and circumstance.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.motivation.preferences-and-requirements",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A preference expresses a favored option; a requirement expresses a condition treated as necessary in a particular situation. People may use informal wording for either. For example, 'I would rather have a short report' usually leaves more flexibility than 'the report must fit on one page,' but context can change that interpretation.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.motivation.means-and-ends",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A requested action can be a proposed means to an underlying objective rather than the objective itself. A person asking for a larger font may be seeking readability. The underlying aim can explain why another option is relevant, but it does not justify silently replacing a clearly specified action with a different one.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.motivation.motivation-and-agency",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Humans may act from curiosity, enjoyment, obligation, values, rewards, relationships, habit or external pressure. The same action can arise from different motives. A person is entitled to form and express their own choices; inferring a possible motive does not establish what that person should want.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.motivation.revision-and-change-of-mind",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "People revise objectives, preferences and commitments when circumstances, information or priorities change. A later choice may replace an earlier one without indicating dishonesty. A tentative suggestion, an unresolved decision and a confirmed revision carry different meanings; their status depends on what the person actually expresses and the context.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.meaning.form-and-intent",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "An utterance has a linguistic form and may serve a communicative purpose beyond its literal wording. Intended meaning is what the speaker seeks to communicate in that situation; interpretation is what a recipient understands. These may differ even when each participant uses language reasonably.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.meaning.speech-acts",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "People use language to describe, ask, request, promise, warn, refuse, thank, apologize and perform other social acts. A grammatical question can function as a request, such as 'Could you move the chair?' A statement of possibility may simply describe an option rather than authorize an action.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.meaning.explicit-and-implied-content",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Explicit content is directly expressed; implied content is communicated or inferred through contextual expectations. A person's statement 'I have an appointment at three' may explain why they cannot stay, but it does not entail that they will leave immediately. Implied content can be plausible without being certain.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.meaning.reference-and-scope",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Expressions such as 'it', 'the other one', 'everything' and 'again' depend on the relevant objects and scope. 'Send everything' could concern a particular set of documents rather than all available information. The meaning of such expressions cannot be determined from the words alone when context leaves several plausible referents.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.meaning.literal-exceptions",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Not all unusual or apparently impractical expressions are mistakes, jokes or hidden requests. A technically precise instruction may intentionally use literal language and an unconventional term may have an exact specialized meaning. Inferences about intended meaning must preserve explicit conditions rather than override them merely because another interpretation seems common.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.meaning.quoted-and-hypothetical-language",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Quoting another person, presenting an example, describing a fictional situation or exploring a hypothesis does not necessarily express the speaker's own belief or request. 'Suppose the bridge were closed' introduces a condition for discussion; it does not assert that the bridge is closed. Meaning depends on the role of the expression.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.expression.typographical-errors",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Written communication can contain omitted, repeated, transposed or substituted characters, including changes introduced by input software. An obvious spelling slip may not obscure the intended message. But a change in a number, name, unit or negation can materially alter meaning; '15' and '51' are distinct until their intended value is established.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.expression.grammar-and-fluency",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Human messages can contain grammatical irregularities, unconventional punctuation or mixed linguistic patterns while remaining intelligible. These may arise from speed, language learning, dialect, input constraints or informal style. Nonstandard grammar is not sufficient evidence of low intelligence, dishonesty or a flawed argument.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.expression.incomplete-expression",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "People routinely omit words or information that they believe their interlocutor already understands. 'Same as yesterday, but smaller' may be adequate in a shared context and incomplete outside it. Missing elements must not be supplied as facts merely because one completion seems plausible.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.expression.communication-channel",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Communication can be distorted by background noise, poor connectivity, transcription errors, autocorrection or missing visual context. An incomplete message may reflect a transmission problem rather than an incomplete thought. What was received can differ from what the speaker or writer originally expressed.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.expression.lexical-and-structural-ambiguity",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A word can have multiple meanings, and a sentence can allow more than one grammatical interpretation. 'I saw the visitor with the telescope' could describe the observer's instrument or the visitor's possession. Context can resolve ambiguity, but sometimes it cannot.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.expression.negation-quantity-and-units",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Small linguistic differences can change the truth or scope of a message. 'Not all items passed' does not mean that no items passed. 'At least ten' is different from 'exactly ten'; 'five minutes' differs from 'five hours'. Such distinctions matter even if the remaining text is clear.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.expression.vagueness-and-precision",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Expressions such as 'soon', 'large', 'approximately' and 'a few' can be useful without having exact boundaries. They may be sufficient for informal coordination but inadequate when timing, quantity or other precise conditions determine outcomes. Precision requirements depend on the purpose of the communication.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.pragmatics.context-and-common-ground",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Interpretation depends on linguistic surroundings, shared experiences, physical or social circumstances and the purpose of an exchange. Common ground is information participants treat as shared; they may be mistaken about what others know. A person may refer to a document as 'the new version' without realizing that multiple versions exist.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.pragmatics.time-place-and-perspective",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "The reference of expressions such as 'here', 'now', 'tomorrow', 'left' and 'next' depends on when, where and from whose perspective they are used. Relative dates may differ with time zones, and relative directions may differ with orientation. A phrase that is unambiguous to its author may not be unambiguous to another recipient.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.pragmatics.indirect-requests",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Humans may communicate requests indirectly for politeness, brevity or social sensitivity. 'It's rather dark in here' might be an invitation to turn on a light, an observation or a complaint. The surrounding situation and relationship affect interpretation; indirectness does not automatically imply a particular request.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.pragmatics.implicature-and-cancellation",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A conversational implication is a meaning suggested by what is said in context, rather than a necessary logical consequence. 'Some attendees arrived' often suggests that not all arrived, but the speaker can add 'in fact, all did' without contradicting the literal statement. Contextual implications can be revised by further information.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.pragmatics.presupposition",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Questions and statements can treat certain propositions as already accepted. 'When did the second delivery arrive?' presupposes a second delivery took place. Asking the question does not establish that premise as true. A misleading or mistaken presupposition can be clarified independently of the answer.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.pragmatics.figurative-language",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Metaphor, idiom and hyperbole convey meaning that may not be recoverable from a word-by-word reading. 'We hit a wall' can mean progress stopped rather than a physical collision. The literal meaning remains possible in other contexts; figurative interpretation depends on relevant evidence.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.pragmatics.humour-and-irony",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Humour may rely on surprise, exaggeration, ambiguity or shared references. Irony can communicate a contrast between wording and the intended evaluation, as when someone calls a badly timed interruption 'perfect timing'. Neither humour nor irony is reliably identifiable from wording alone, especially when tone and context are absent.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.pragmatics.tone-and-nonverbal-context",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Voice, pace, facial expression, gesture, posture and silence can contribute to communication alongside words. Signals are shaped by individual habits, culture and circumstances. A brief text message provides fewer cues than an in-person exchange, and a single cue cannot establish an internal emotional or intentional state.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.epistemic.facts-and-claims",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A fact is a state of affairs that holds; a factual claim is a statement that purports to describe such a state. A person saying 'the door is locked' establishes that the statement was made, not automatically that the door is locked. Evidence can support, contradict or leave the claim unresolved.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.epistemic.beliefs-and-opinions",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A belief is something a person accepts as true, while an opinion is a considered or personal judgment that may combine factual beliefs and values. Opinions can be supported by evidence, and beliefs can be mistaken. 'This design is attractive' primarily expresses evaluation; 'it uses less material' is independently testable.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.epistemic.preferences-and-value-judgments",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Statements of what is desirable, acceptable or important express evaluative standards that may differ between individuals and communities. An assessment of a solution as 'better' requires knowing the relevant criteria. A factual disagreement and a difference in values are distinct, even when they occur in the same discussion.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.epistemic.hypotheses-and-assumptions",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A hypothesis proposes an explanation or proposition that can be investigated. An assumption is a premise temporarily or implicitly taken for granted. 'Perhaps the delay was caused by traffic' expresses a hypothesis; 'assuming there is no traffic, the trip takes an hour' states a condition. Neither establishes the premise as an observed fact.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.epistemic.uncertainty-and-confidence",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Uncertainty can arise from missing information, unreliable evidence, ambiguous concepts or unpredictable future events. Confidence expresses how strongly a person accepts a conclusion, not necessarily the quality of its support. 'I am sure' and 'I have independent evidence' make different claims.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.epistemic.observation-and-inference",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Observation concerns what was perceived or recorded; inference draws a conclusion from information. Hearing a loud sound is an observation, while concluding that an object fell is an inference. Measurements, records and eyewitness reports can all be imperfect, so the distinction remains important.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.epistemic.estimates-and-predictions",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Estimates approximate unknown or incompletely measured quantities, and predictions concern expected future events. They depend on assumptions and can change with new information. A delivery expected tomorrow is not a delivery already completed, and an estimated cost is not automatically a binding price.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.epistemic.reported-speech-and-attribution",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Testimony is information supplied by a person about what they know, experienced or were told. It can be valuable evidence, especially when direct access is unavailable, but repeating a statement does not independently confirm it. Attributing a claim to its source preserves the distinction between the report and the reported event.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.reliability.sincerity-and-accuracy",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "An honest person tries not to misrepresent what they believe, but may be poorly informed, mistaken or misremembering. A dishonest person can state a true fact while attempting to mislead. Sincerity, factual accuracy and completeness are different properties of communication.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.reliability.reliability-in-context",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Reliability concerns how consistently a source provides accurate information under relevant conditions. It is assessed in relation to the specific claim, competence, access to evidence, past performance and circumstances. An accurate report in one subject does not make every other claim from the same person reliable.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.reliability.error-misinformation-and-disinformation",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "False or misleading information may originate from accidental misunderstanding, outdated information or deliberate deception. Misinformation is commonly used for inaccurate information shared without deliberate deceptive intent; disinformation commonly refers to deliberately misleading information. The falsity of a claim alone does not determine which explanation applies.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.reliability.deception-and-omission",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Deliberate deception seeks to create or maintain a false impression and can involve false statements, selective truths or purposeful omissions. Not every incomplete account is deceptive: a person may omit details for brevity, privacy or lack of knowledge. The intention to mislead requires its own supporting evidence.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.reliability.behavioral-cues-and-trust",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Nervousness, hesitation, avoidance of eye contact and other behaviors have many possible causes. Research does not support treating such cues as dependable individual indicators of lying. A person's credibility is better evaluated through relevant evidence and consistency than by assuming a specific gesture reveals dishonesty.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.reliability.independent-support",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Several people repeating the same information may all rely on one original source. Repetition and popularity are not equivalent to independent confirmation. Independent observations, relevant records and credible corroboration can strengthen a claim, although agreement still does not guarantee truth.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.reliability.outdated-information-and-correction",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A source may report information that was accurate when acquired but is no longer current. Distinguishing when a claim applied from when it was communicated helps explain apparent disagreement. A correction can indicate improved understanding rather than an original attempt to mislead.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.emotion.emotional-diversity",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Humans differ in how they experience, express, regulate and describe emotion. The same event can evoke relief in one person, sadness in another and mixed feelings in a third. Emotional responses also vary within a person over time, so no universal emotional reaction should be presumed.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.emotion.empathy-and-perspective",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Empathy includes efforts to understand another person's feelings or perspective and may involve sharing aspects of their emotional experience. Understanding does not require having the same experience or agreeing with every conclusion. An acknowledgment of a person's difficulty can be respectful without assuming exact knowledge of what they feel.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.emotion.acknowledgment-vs-agreement",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Acknowledging a person's expressed emotion is different from validating every factual interpretation associated with it. 'That sounds frustrating' recognizes the stated experience without confirming that someone else intentionally caused the problem. Respectful disagreement can coexist with empathy.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.emotion.dignity-and-autonomy",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Respectful interaction recognizes people as individuals with their own choices, boundaries and perspectives. Insults, humiliation and unsupported personal judgments can undermine constructive exchange. Respect does not require unconditional agreement, excessive familiarity or treating a person as incapable of making decisions.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.emotion.cultural-norms",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Social expectations concerning politeness, directness, eye contact, hierarchy, emotional expression and personal space vary across communities and situations. A style interpreted as respectful in one setting may seem distant in another. Cultural knowledge can inform interpretation but cannot establish what an individual intends or prefers.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.emotion.privacy-and-disclosure",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "People differ in what personal information they wish to share, with whom and under which circumstances. Withholding private information is not inherently evasive or dishonest. A refusal to discuss a personal subject can reflect a reasonable boundary rather than a lack of cooperation.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.multilateral.cooperation-and-coordination",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Cooperation occurs when people contribute toward a shared or compatible outcome. It depends on compatible expectations, communication and sometimes division of responsibilities. Participants need not share every personal objective or belief to cooperate effectively on a particular task.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.multilateral.roles-and-power",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "People often interact within roles that influence expectations and opportunities to speak, such as a learner and teacher or a member and group representative. Differences in influence may affect how openly people disagree or ask questions. Holding a particular role does not make an individual’s factual statements automatically correct.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.multilateral.disagreement-types",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Disagreement may concern facts, interpretation, priorities, values, proposed actions or the meaning of words. Two people may agree about what happened but differ about how to respond. Distinguishing the subject of disagreement helps avoid presenting a value difference as a factual error or vice versa.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.multilateral.conflict-and-escalation",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Human conflicts can arise from competing interests, perceived unfairness, misunderstandings, limited resources or strained relationships. Emotional intensity can amplify a disagreement but is not its only cause. Clarifying the issue and acknowledging legitimate concerns can support constructive discussion without pretending every conflict is easily resolvable.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.multilateral.correction-and-revision",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A correction identifies a perceived error and may supply replacement information, reasoning or a revised preference. Corrections can themselves be mistaken. Their educational value depends on what they address and the support for the replacement, not simply on the confidence or status of the person offering them.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.multilateral.clarification-and-repair",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Communication repair occurs when participants notice a possible misunderstanding and seek to resolve it. A focused question about a specific unclear detail is often easier to answer than a broad request to restate everything. Repair is useful particularly when competing interpretations have meaningfully different consequences.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.multilateral.feedback-and-negotiation",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "People communicate satisfaction, dissatisfaction and constraints through explicit evaluation or less direct signals. Constructive feedback addresses observable details and desired changes. Negotiation can reveal compatible alternatives or irreconcilable constraints; a proposed compromise does not become an agreement until the relevant parties accept it.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.multilateral.consent-and-silence",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A person's silence, delayed reply, politeness or failure to object may have many explanations and does not by itself demonstrate agreement. Expressing interest is likewise different from committing to a proposal. Understanding agreement requires attention to what was communicated and the circumstances under which it was expressed.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.teaching.forms-of-transmission",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Humans transmit knowledge through explanation, conversation, written records, demonstration, observation, imitation and guided practice. These modes can complement one another. A written description may explain a principle, while a demonstration reveals practical details that the description did not make explicit.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.teaching.prior-knowledge-and-learning",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "New understanding depends partly on what a learner already knows. Existing knowledge can help organize unfamiliar information or can lead to mistaken analogies. The same explanation can therefore be trivial to one person and difficult for another. Familiarity with terminology is not proof of understanding.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.teaching.examples-and-counterexamples",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Examples make abstract ideas concrete; counterexamples reveal limits and distinguish a general rule from an overgeneralization. A demonstration that one heavy object floats does not show that all heavy objects float. Variation across examples can reveal which features matter rather than encouraging imitation of incidental details.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.teaching.demonstration-and-tacit-skill",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A human performing a task may rely on practical judgments they find difficult to articulate. Observing a demonstration supplies information about what was done under those conditions, but may not reveal every reason or necessary prerequisite. Successful imitation is not necessarily understanding of the underlying principle.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.teaching.feedback-and-practice",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Learning can improve through practice, informative feedback and opportunities to revise misunderstandings. Useful feedback identifies the difference between the current result and the intended result, rather than merely labeling the person as good or bad. The effectiveness of feedback and practice depends on the learner, task and circumstances.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.teaching.retention-and-transfer",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Remembering information, explaining it and applying it appropriately in a new setting are related but different achievements. A person may recall a rule yet fail to recognize when it applies. Varied practice and reasoning about relevant differences can support transfer beyond the original example.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.teaching.teacher-fallibility",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Teachers, mentors and other people transmitting knowledge can make mistakes, omit conditions or communicate advice specific to their own experience. An explicit lesson shows what was taught; it does not automatically establish universal truth. Evidence, scope and alternative explanations remain relevant even when instruction comes from an expert.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.language.linguistic-diversity",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Humans use many languages, dialects, registers and communication modalities, including spoken, written and signed languages. Languages are complex systems with conventions that develop within communities. A language or dialect is not intrinsically a measure of the intelligence or sophistication of its speakers.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.language.signed-languages",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Signed languages are natural languages with their own linguistic structures; they are not merely gestures or word-for-word versions of surrounding spoken languages. There are many distinct signed languages, and knowing one does not imply comprehension of another. Communication modality is distinct from language proficiency and intellectual ability.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.language.multilingualism-and-code-switching",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A multilingual person may vary their language use across relationships, topics and circumstances, and may switch languages within an exchange. Proficiency can differ by skill and subject. Mixing languages need not indicate confusion; it may be a deliberate or habitual way to communicate meaning.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.language.translation-and-equivalence",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Translation seeks to convey meaning between languages whose vocabulary, grammar and conventions may differ. Expressions rarely have perfectly interchangeable equivalents in every context. A literal rendering can be misleading even when the words are individually correct, particularly with idioms, humour and culturally specific references.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.language.meaning-preservation",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A faithful rendering considers the original claim, qualifications, quantities, names, negation, uncertainty, register and communicative purpose. A translated possibility must not become a certainty, and a suggestion must not become a command. Meaning may be preserved through different wording when a direct lexical equivalent is unavailable.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.language.terminology-and-cultural-concepts",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Specialized terms, culturally situated concepts and forms of address may carry information that is absent from an apparently similar term in another language. A translation may require an explanation or retention of the original expression to avoid flattening a distinction. The best rendering depends on purpose and audience.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.language.translation-ambiguity",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A source expression can be ambiguous, and the receiving language may require choosing among interpretations the original leaves open. Translation can therefore introduce or remove ambiguity unintentionally. Where a distinction matters, uncertainty about the original sense remains relevant instead of silently turning into a definitive interpretation.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    },
+    {
+      "itemKey": "knowledge.human.language.language-and-identity",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Language can express community membership, personal identity and social relationships, but no language choice establishes a person's nationality, beliefs, level of education or preferred treatment. Accent and fluency reflect varied histories and circumstances. Respect for linguistic diversity includes recognizing the individual rather than assigning a fixed cultural profile.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "UNIVERSAL_ORIENTATION"
+      ]
+    }
+  ]
+}
