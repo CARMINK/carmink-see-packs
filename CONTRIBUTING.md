@@ -2,6 +2,12 @@
 
 This repository welcomes focused proposals for reusable cognitive education. Do not upload private content, customer information, credentials, or proprietary material.
 
+## Connect with CARM’INK
+
+Learn about the broader research and engineering initiative on the [official CARM’INK website](https://carmink.com).
+
+Use this repository for focused public Pack proposals, corrections and documentation contributions. For research partnerships, institutional or domain-specific education initiatives, product enquiries, SEE testing or engineering collaboration, use the [official contact page](https://carmink.com/contact). Do not include confidential information in public issues or pull requests.
+
 ## Contribution license
 
 By submitting original material for inclusion, you confirm that you have the right to contribute it and agree to license your contribution under [CC BY 4.0](LICENSE). You retain your applicable rights; no assignment of copyright is required.

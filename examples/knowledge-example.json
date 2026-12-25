@@ -7,7 +7,10 @@
     "purpose": "public-format-example",
     "license": "CC-BY-4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "CARM’INK SEE — Cognitive Packs contributors"
+    "attribution": "CARM’INK SEE — Cognitive Packs contributors",
+    "repository": "https://github.com/CARMINK/carmink-see-packs",
+    "projectWebsite": "https://carmink.com",
+    "projectContact": "https://carmink.com/contact"
   },
   "ontologyProfileDependencies": [],
   "requiredCapabilityClasses": [],
