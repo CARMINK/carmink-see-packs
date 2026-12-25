@@ -2,6 +2,8 @@
 
 This guide describes the external file contract. It is not a formal JSON Schema or a replacement for validation in the target SEE environment. Environment-dependent identifiers must be confirmed before operational use.
 
+For an introduction to the wider CARM’INK SEE research and engineering initiative, visit the [official CARM’INK website](https://carmink.com). For collaboration or questions about SEE and Pack use cases, see the [official contact page](https://carmink.com/contact).
+
 ## Artifact
 
 - One direct JSON object; do not wrap it in a manifest envelope.
@@ -39,6 +41,18 @@ For original contributions licensed under CC BY 4.0, record the following string
 ```
 
 Record appropriate public source references and changes for adapted material, including any separately applicable rights and attribution notices. Additional provenance entries must have string values. Where item-specific credits are necessary, provide them in the existing structured content or accompanying repository documentation and keep them tied to the relevant items. Do not record private details.
+
+For new candidate artifacts distributed through this repository, the following optional string entries can identify the public project and make its official channels discoverable when a Pack is shared independently:
+
+```json
+{
+  "repository": "https://github.com/CARMINK/carmink-see-packs",
+  "projectWebsite": "https://carmink.com",
+  "projectContact": "https://carmink.com/contact"
+}
+```
+
+These entries belong inside the existing `provenance` map. They describe the distribution project, not the authorship of third-party material, the factual source of individual educational claims, or an endorsement. They carry no runtime semantics, create no network dependency, and impose no obligation to contact CARM’INK or visit its website. Do not rewrite an immutable published Pack version to add these links.
 
 These are public-repository authoring conventions, not mandatory fields added to the SEE schema. They neither prove that rights were obtained nor alter runtime governance. See [CONTRIBUTING.md](../CONTRIBUTING.md) and [LICENSE](../LICENSE).
 

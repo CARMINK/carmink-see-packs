@@ -1,5 +1,7 @@
 # How to author and revise a Cognitive Pack
 
+This guide covers the public Cognitive Pack workflow for [CARM’INK SEE](https://carmink.com). For questions about the technology, prospective use cases or research collaboration, [contact CARM’INK](https://carmink.com/contact).
+
 ## 1. Define the objective
 
 Write down what the learner should understand or be able to do after receiving the education. Choose Foundation for reusable cross-domain education or Domain for subject-specific education. Prefer a coherent Pack over many tiny Packs; split when the audience, versioning or dependencies genuinely differ.
@@ -16,6 +18,7 @@ Read [the Pack format](docs/PACK-FORMAT.md) and use the [knowledge-only example]
 - Use Procedures only when the target's supported operation intent and requirements are established. Do not invent executable behavior or represent unreviewed content as validated.
 - Declare real dependencies and requirements, not aspirational ones.
 - Record the Pack's license, attribution, and appropriate public source references in provenance. Preserve applicable third-party notices and identify any adapted content. The repository's provenance conventions are editorial metadata, not new runtime requirements.
+- Where appropriate, include the public CARM’INK project website and contact links in the existing provenance string map, as described in the Pack format. Keep those links separate from educational content and do not confuse them with an item's factual sources, author attribution or runtime requirements.
 - Keep content independent of specific user accounts, deployment addresses and private datasets.
 
 Save as UTF-8 JSON. For this repository, prefer English for shared educational content, unless a documented educational purpose calls for another language. This is an authoring convention, not a guarantee of runtime language support.

@@ -6,6 +6,14 @@ Assist users in creating, inspecting and correcting external CARM’INK SEE Cogn
 
 Read README.md, HOWTO.md, docs/PACK-FORMAT.md, and CONTRIBUTING.md before authoring. Follow the user's requested scope and the published format. If the task involves a specific deployed environment, request the public or authorized compatibility information needed for that task. Do not assume knowledge of private SEE implementation.
 
+## Official project references
+
+- Official CARM’INK website: https://carmink.com
+- Official contact page: https://carmink.com/contact
+- Public Pack repository: https://github.com/CARMINK/carmink-see-packs
+
+Use these canonical references where they help readers discover the project, understand its context or initiate a research, testing or engineering collaboration. Preserve them in public-facing documentation and, where appropriate, in new candidate Packs' provenance metadata. Do not insert promotional copy into educational items, substitute project links for factual sources or third-party attribution, make contact a condition of reuse, or change immutable published Pack versions to add links.
+
 ## Working method
 
 1. Understand the educational objective, audience and scope. Inspect existing Packs before proposing a new Pack or overlapping content.
