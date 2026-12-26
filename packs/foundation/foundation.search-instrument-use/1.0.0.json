@@ -1,0 +1,1316 @@
+{
+  "packId": "foundation.search-instrument-use",
+  "version": "1.0.0",
+  "type": "FOUNDATION",
+  "provenance": {
+    "authority": "CARM’INK SEE — Cognitive Packs contributors",
+    "purpose": "Original domain-independent education for intelligent documentary search, evidence interpretation and exploration",
+    "language": "English",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "CARM’INK SEE — Cognitive Packs contributors, Foundation Search Instrument Use, version 1.0.0",
+    "repository": "https://github.com/CARMINK/carmink-see-packs",
+    "sourcePath": "packs/foundation/foundation.search-instrument-use/1.0.0.json",
+    "projectWebsite": "https://carmink.com",
+    "projectContact": "https://carmink.com/contact",
+    "sourceUse": "Original educational synthesis and invented illustrative examples. Public references support general concepts; no source text or third-party assets are incorporated or relicensed. Instrument-specific education uses a maintainer-supplied compatibility description, without reproducing restricted implementation details.",
+    "sources.contract": "CARM’INK SEE public Pack contract: https://github.com/CARMINK/carmink-see-packs/blob/main/docs/PACK-FORMAT.md",
+    "sources.retrieval": "Manning, Raghavan and Schütze, Introduction to Information Retrieval (2008), Boolean retrieval, normalization, query expansion and evaluation: https://nlp.stanford.edu/IR-book/html/htmledition/boolean-retrieval-1.html ; https://nlp.stanford.edu/IR-book/html/htmledition/stemming-and-lemmatization-1.html ; https://nlp.stanford.edu/IR-book/html/htmledition/relevance-feedback-and-query-expansion-1.html ; https://nlp.stanford.edu/IR-book/html/htmledition/evaluation-in-information-retrieval-1.html",
+    "sources.semantic": "W3C RDF 1.1 Concepts and Abstract Syntax: https://www.w3.org/TR/rdf11-concepts/ ; DCMI Metadata Terms: https://www.dublincore.org/specifications/dublin-core/dcmi-terms/",
+    "sources.sparql": "W3C SPARQL 1.1 Query Language: https://www.w3.org/TR/sparql11-query/",
+    "sources.documentary": "Library of Congress, Archival Description: https://www.loc.gov/librarians/archival-description/"
+  },
+  "ontologyProfileDependencies": [],
+  "requiredCapabilityClasses": [],
+  "verificationExpectations": [
+    "DU_REVISION_ACCEPTANCE"
+  ],
+  "constraints": {
+    "sector": "default",
+    "security": "CORE_IAM_AND_POLICY",
+    "competence": "NOT_GRANTED_BY_PACK",
+    "constitutionalOverride": "FORBIDDEN"
+  },
+  "content": [
+    {
+      "itemKey": "knowledge.search.needs.objective-versus-query",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A human information need is the outcome sought, not necessarily the words used to request it. Identify the subject, desired evidence, relevant constraints and expected coverage. Someone asking whether a design changed may need dated versions and comparisons rather than documents containing the word \"change\". A search formulation is a revisable representation of that need.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "OPERATION_INTENT=SEARCH_DOCUMENTARY_UNITS"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.needs.precision-recall",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Precision concerns the proportion of retrieved items that are relevant; recall concerns the proportion of all relevant items retrieved within a defined universe. A lookup for a known report favors precision, while a survey of possible prior work favors recall. True recall is usually unknown unless the relevant population has been established.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.needs.precision-recall"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.needs.known-item-versus-discovery",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Known-item search aims to locate a particular entity or document, often with a distinguishing title or identifier. Exploratory search learns about a topic, vocabulary and relationships as it proceeds. A request to find a particular specification differs from a request to understand competing specifications; the latter may benefit from multiple queries and evidence comparison.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.needs.constraints-and-preferences",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A requirement such as records created before a specified date is different from a preference for recent material. Strict constraints restrict eligibility; preferences help prioritize eligible results. Applying a preference as a mandatory filter can hide useful evidence. Where the distinction is unclear and materially affects the result, make the interpretation explicit.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.needs.strategy-selection",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Select a retrieval strategy based on the objective, known identifiers, available fields, vocabulary, ambiguity and coverage requirements. A short exact lookup, broad lexical discovery and a structured relational query solve different problems. An educational description of an instrument is not evidence that it is callable; actual governed ability, scope and restrictions determine executable choices.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "OPERATION_INTENT=SEARCH_DOCUMENTARY_UNITS"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.lexical.single-word",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A single-word search can discover the distribution of a topic or locate records containing a distinctive name. Common words may yield heterogeneous results; rare ones may miss spelling variants. For example, \"bearing\" could concern a machine part, direction or conduct. Examine context before interpreting all matches as referring to one sense.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.lexical.single-word"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.lexical.multi-word",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Several words can represent a more distinctive combination, such as \"battery enclosure corrosion\". Depending on the instrument, terms may be optional, mandatory, ranked or interpreted together; do not assume that spaces mean conjunction. Additional terms improve specificity only when they preserve the relevant vocabulary and intended relationship.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.lexical.multi-word"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.lexical.lexical-ranking",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A ranked lexical result orders candidate records according to the search instrument's relevance criteria. High position can reflect term frequency or other signals, not factual reliability or complete topical relevance. Lower-ranked documents may contain stronger evidence. Compare content and scope instead of treating rank as a conclusion.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.lexical.lexical-variants",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Names, spelling conventions, abbreviations, hyphenation and historical terminology can vary across collections. Searching alternative forms may improve recall when variants refer to the same concept. A superficial resemblance does not establish equivalence: an abbreviation may denote several entities, while two unrelated people may have identical names.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.natural-language.natural-language-question",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Natural-language search starts from human expression, including questions, descriptions and incomplete sentences. Extract the entities, relationships, time references and requested answer without merely searching every word. \"Which manuals explain safe storage?\" expresses a need for explanatory documents about storage, with safety as a relevant condition, rather than a demand for a literal sentence match.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.natural-language.natural-language-question"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.natural-language.interpretation-visibility",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A search interpretation describes what the request was taken to mean and which constraints were represented. It helps a human detect a mistaken term or omitted restriction. Expose meaningful choices such as interpreting \"last year\" as a particular interval or searching variants of a name; avoid claiming an interpretation was executed unless actual evidence confirms it.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.natural-language.morphology",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Inflected forms such as \"repair\", \"repairs\" and \"repaired\" can refer to related concepts. Stemming approximates word forms; lemmatization seeks linguistic base forms. Whether a retrieval instrument uses either depends on its supported language and analysis. Expansion can help recall but may conflate distinct senses. Do not normalize an identifier as ordinary prose.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.natural-language.morphology"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.natural-language.ambiguity-and-senses",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A natural-language term may have several senses, referents or grammatical roles. \"Records about Jordan\" may refer to a person, a country or an organization. Existing context may resolve the reference; if it does not, distinguish plausible meanings and clarify when choosing one would materially change the answer.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.natural-language.ambiguity-and-senses"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.natural-language.reformulation",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Reformulation replaces or supplements search expressions with better representations of the same objective. It can remove filler, expand a synonym, correct a likely typo or introduce a more discriminating term. Explain changes that affect scope. Replacing \"failure reports\" with \"maintenance reports\" without preserving the failure condition could change the objective rather than improve its expression.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.natural-language.reformulation"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.natural-language.language-and-script",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A human request and the relevant records may use different languages or scripts. Translated terms, transliterations and original forms can differ in retrieval behavior. Use verified language support and preserve names and identifiers. A translation of a technical concept can be approximate; checking the original expression may prevent false equivalence.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.literal.phrase",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Phrase search seeks an ordered sequence of words where supported, unlike an unordered topical search. It is useful for distinctive titles, quotations and fixed expressions. Exactness may depend on tokenization, punctuation and normalization; quotation marks in a human request are not proof that the instrument supports a particular syntax.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.literal.phrase"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.literal.technical-literal",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Technical literals can contain punctuation, whitespace, digits, symbols or capitalization that carry meaning, as in \"E-17\", \"x/y\" or a version string. An ordinary language analyzer may split or normalize these forms. Prefer a verified literal or exact-field search when their exact identity matters, and preserve the original string for verification.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.literal.technical-literal"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.literal.identifier",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "An identifier distinguishes an entity within a namespace or collection. Searching an exact identifier can be more reliable than searching a title, but identical local codes may exist in different namespaces. Keep the namespace and original value, distinguish aliases from canonical identifiers, and verify that the returned entity is the intended one.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.literal.identifier"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.literal.code-versus-language",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A short string may be a word, a standardized code, a catalogue reference or a fragment of source code. Treating \"AB-014\" as a typo for \"AB-14\" can retrieve a different object. When meaning depends on character-level precision, use supported literal matching or request clarification rather than silently rewriting the string.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.literal.exact-match-limits",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A literal can be absent from indexed fields even when it occurs in an attached document or image not transcribed into searchable text. An exact match can also exist in an incidental field instead of the intended identifier field. Interpret the match in its documented field and source coverage before drawing conclusions.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.intended-advanced.intended-structured-interpretation",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Intended Advanced Search is understood here as expressing what structured conditions a human appears to intend before selecting a supported search instrument. \"Invoices from supplier X after 2022 excluding drafts\" suggests a document type, creator or supplier role, date range and exclusion. This interpretation is distinct from an executed structured query and does not imply a separately callable cognitive operation.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.intended-advanced.intended-structured-interpretation"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.intended-advanced.mapping-intention-to-fields",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A structured intention must be compared with the available ontology and field meanings. A human's \"from Paris\" might mean place of creation, subject location or sender address. A field whose label resembles that phrase is not necessarily semantically appropriate. If the intended relation has no verified searchable representation, describe the unsupported restriction or seek clarification.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.intended-advanced.partial-structured-coverage",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "An intended structured search may contain conditions that only some instruments can express. The supported subset may retrieve candidates and subsequent evidence inspection can evaluate additional conditions, if authorized. It is misleading to report that every intended restriction was applied when a condition was instead deferred, approximated or not evaluable.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.advanced.conjunction-disjunction",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Conjunction requires all specified conditions; disjunction accepts at least one alternative. Searching reports associated with either wind or solar power and also concerning maintenance requires grouping the alternatives before combining them with maintenance. Different groupings express different sets. Translate the semantic relationship into only the supported query representation.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.advanced.conjunction-disjunction"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.advanced.negation",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Negation excludes records satisfying a stated condition within a defined universe. A record without a \"draft\" label is not necessarily a confirmed final document. Missing fields, incomplete descriptions and different operator semantics can affect exclusions. Do not infer proof of absence merely from an unmatched negated search.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.advanced.negation"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.advanced.grouping-precedence",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Mixed conjunctions, alternatives and exclusions should be grouped according to the intended logic. \"(A or B) and C\" differs from \"A or (B and C)\". The notation here illustrates logic, not the accepted syntax of every instrument. A complex formulation is useful only when its grouping is supported and verifiable.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.advanced.field-specific-conditions",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A field-specific search restricts a condition to a selected property rather than any text. Searching for \"Mercury\" as a creator differs from searching the same word as a subject or title. Field identity, value type and supported operator are prerequisites; a coincidental text match does not establish the requested property.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.advanced.field-specific-conditions"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.advanced.ranges-and-null",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Numeric and ordered values may support ranges when their types and units are known. A value of 25 is ambiguous without its unit, and a missing measurement is unlike zero. Check boundary inclusion, units, typing and missing-value behavior; a lexical ordering of numbers is not a substitute for numeric comparison.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.semantic.ontology-concepts",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "An ontology describes concepts and relationships with defined meanings. It can distinguish a creator, a topic, a location and a documentary type even if they contain similar words. Use the ontology definitions actually available in the governed context, not guessed field names or invented concept identifiers.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.semantic.ontology-concepts"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.semantic.label-versus-identity",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A semantic concept may have several labels or translations associated with a stable identifier. The text \"organization\" can also denote different concepts in different vocabularies. Prefer confirmed concept identity and scope when making semantic constraints; labels alone are insufficient to establish equivalence.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.semantic.label-versus-identity"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.semantic.controlled-vocabulary",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A controlled vocabulary may organize preferred labels, alternative labels and broader or narrower concepts. Expansion to related concepts is appropriate when the objective includes them. Retrieving narrower concepts by a broader label depends on supported semantics; a synonym is not necessarily a broader or narrower term.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.semantic.semantic-versus-fulltext",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Structured semantic fields can identify a class or relation while text retrieval discovers content not represented in those fields. Neither guarantees completeness if metadata or textual coverage is incomplete. Combining both can improve evidence selection, provided a missing structured field is not silently treated as evidence the relation does not exist.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.space-time.temporal-property",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A date can describe creation, publication, revision, receipt, validity or an event mentioned in a record. \"Documents about 2010\" is different from \"documents created in 2010\". Identify which time property is needed before filtering, and distinguish the document's own date from dates in its content.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.space-time.temporal-property"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.space-time.temporal-interval",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Time constraints can describe instants, intervals, open-ended periods or relative expressions. \"During June\" may require overlap with a month, not only events beginning in it. Establish the relevant year and boundary convention, and convert relative expressions using the appropriate known temporal context. Do not invent missing date precision.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.space-time.temporal-interval"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.space-time.uncertain-dates",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Some dates are approximate, inferred, incomplete or expressed as ranges. A record dated \"circa 1900\" should not be treated as certainly created on a specific day. An instrument may not support uncertainty-aware comparisons; communicate that limitation rather than presenting an exact date from an estimate.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.space-time.geographic-identity",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Place names may refer to multiple locations or change through time. A document mentioning \"Springfield\" is not necessarily about a particular city. Confirm place identity, the geographical role and relevant period using available metadata or evidence. Coordinates and names can support different forms of spatial retrieval.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.space-time.geographic-identity"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.space-time.geographic-constraints",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A named-place condition, a point within an area and distance from a location are different constraints. Their availability depends on the searchable data and supported spatial operators. A map marker may describe a related location rather than the location of creation. Missing or imprecise coordinates do not establish that a record lacks geographical relevance.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.hierarchy.hierarchy",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Documentary units may represent collections, aggregates, individual records or components. A match in a child unit can be understood through its parent context, while a parent description may cover many children. Do not assume that all descendants individually satisfy a parent-level statement or that all child content is present in the parent text.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.hierarchy.hierarchy"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.hierarchy.relationship-types",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Relations may express composition, reference, authorship, succession, association or other defined semantics. A graph edge is evidence of a represented relation, not evidence that every possible real-world relationship is known. Interpret edge direction and type before inferring connected records are relevant.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.hierarchy.relationship-types"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.hierarchy.navigation-versus-retrieval",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Following an authorized relation can reveal context or supporting records that did not match the original search. Such navigation is not necessarily a new search and does not imply the connected items meet the original criteria. Preserve the distinction between original matches and associated evidence.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.hierarchy.identity-and-versions",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A documentary item may have multiple revisions, formats, descriptions or related copies. Similar titles or duplicated content do not establish that records are identical. Use available stable identifiers and version information to distinguish distinct items, represent alternative versions and avoid duplicate counting when the objective concerns unique documents.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.sparql.graph-pattern",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "SPARQL can retrieve bindings from RDF graphs through patterns of subjects, predicates and objects. Variables can connect patterns, such as finding resources created by a particular organization and linked to a place. A graph pattern relies on the endpoint's vocabulary and data, not on intuitive labels or assumptions about a local full-text index.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.sparql.graph-pattern"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.sparql.select-and-ask",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "In standard SPARQL, SELECT returns variable bindings matching patterns, while ASK returns whether a pattern has a solution. Support must be verified for the authorized endpoint and instrument. A false ASK result describes the queried graph under that query, not necessarily a real-world nonexistence claim.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.sparql.select-and-ask"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.sparql.optional-and-filter",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "An OPTIONAL pattern can retain solutions even when additional information is missing; a FILTER restricts solutions according to an expression. The distinction matters when retrieving records with possibly missing creator labels. Missing bindings are not automatically false assertions; typed values and endpoint query semantics influence comparison results.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.sparql.duplicates-and-limits",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "SPARQL can produce multiple solutions for the same resource when relationships have several values. DISTINCT removes duplicate projected solution rows, not necessarily every duplicate underlying entity. LIMIT bounds returned solutions; it does not by itself establish the population size. Aggregates require explicit interpretation of what is being counted.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.sparql.external-endpoint-boundary",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "An external RDF endpoint is a separate source with its own availability, query restrictions, vocabulary, coverage and provenance. Query only through a currently authorized supported instrument; do not assume access from a user's mention of an endpoint. Remote answers can supplement local documents, but do not claim remote triples belong to the local collection.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.sparql.external-endpoint-boundary"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.sparql.sparql-service-limitations",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "The SPARQL language includes features whose support varies by endpoint and query profile. A read-only supported query path does not imply permission to update graphs, federate queries, run arbitrary workloads or send protected values externally. Availability of a human-facing tool is not proof of an executable cognitive Capability.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.facets.facet-meaning",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Facets summarize represented values over a result population, such as document type, language or creator. They help discover useful filters and interpret how the collection is described. Their counts may be constrained by the current query, scope, missing values or measurement method, and multiple facets can include the same record.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.facets.facet-meaning"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.facets.filter-versus-ranking",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Filtering changes which results satisfy the current selection; sorting or ranking changes their order without necessarily changing membership. Selecting \"French\" as a language filter is unlike ranking French documents first. Apply filters according to the objective rather than merely because a prominent facet value is available.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.facets.progressive-refinement",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A broad search can reveal useful terms, categories and disambiguating facets. Refine by testing a meaningful constraint, checking the result population and retaining the original objective. Excessive filters can conceal relevant records; a rare facet may be important. Refinement is a search strategy, not an assurance of a separate executable operation.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.facets.progressive-refinement"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.facets.facet-counts",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A record associated with two contributors can count in both contributor categories. Facet totals may accordingly exceed unique result counts; unclassified or missing fields may make sums smaller. Interpret counts using the documented population and grouping semantics. Do not turn a visible facet distribution into a claim of exhaustive classification.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.continuation.result-reuse",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A follow-up such as \"show the next results\" or \"which of those reports mention maintenance?\" refers to a previous result universe if that reference is available and authorized. Reusing the relevant governed result preserves continuity. A new search may differ because data, scope or ranking changed. Do not silently substitute it for continuation.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "OPERATION_INTENT=SEARCH_DOCUMENTARY_UNITS"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.continuation.changed-objective",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A request to add a previously excluded subject, change time scope or look in another authorized collection can require a new search rather than exploration of the existing result set. Explain the changed criteria and keep the distinction between earlier and new results. A different presentation of the same population does not itself justify rerunning retrieval.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.continuation.result-reference",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "An existing search reference may identify a particular query, population or result context. Use it only when the supported instrument confirms that it is valid for the current authorized objective. Do not reconstruct a missing reference from a title or guessed identifier. If exact continuity cannot be established, acknowledge it and offer an authorized alternative.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.continuation.result-reference"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.continuation.snapshot-comparison",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A search can reflect the collection at a particular state. Later records, edits, changes of scope or access may alter matches. Comparing two result populations requires compatible definitions and known timing. A difference in counts alone does not establish which records changed or why.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.exhaustive.defined-universe",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Exhaustiveness means accounting for all matches within a specified authorized search universe and supported criteria, not all information that exists. Define the collection scope, query semantics, known coverage and relevant population. If the objective concerns the world outside that universe, explain why even a complete local result cannot prove global completeness.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "OPERATION_INTENT=SEARCH_DOCUMENTARY_UNITS"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.exhaustive.pages-and-totals",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A page contains a subset of a result population. Its size, the number of records retrieved so far and the reported total are different quantities. A total may be exact, estimated, unavailable or restricted. Do not infer completeness from a full first page or invent unseen records from a total.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.exhaustive.pages-and-totals"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.exhaustive.coverage-accounting",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A result set can contain 120 matches, of which 30 have been retrieved for inspection and 8 judged relevant. These counts describe different stages. When a human requests every matching result or exhaustive review, disclose any remaining pages, uninspected items, duplicates or unavailable evidence rather than equating a summary with review completion.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.exhaustive.coverage-accounting"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.exhaustive.limits-and-partiality",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Completeness may be limited by pagination, endpoint bounds, permission restrictions, missing indexing, retrieval errors or time available. Report known limits and the extent of actual inspection. An interrupted or partial enumeration must not be represented as complete, even when the visible response looks plausible.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.evidence.result-versus-evidence",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A search match is a candidate source, not a verified answer. Titles, snippets and metadata may indicate relevance without establishing the underlying fact. Open authorized supporting evidence when needed to evaluate exact wording, context and relationship to the question; if only metadata is available, state that evidential limitation.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "OPERATION_INTENT=OPEN_SUPPORTING_EVIDENCE"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.evidence.evidence-selection",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Choose records that directly address the question, have sufficient context and collectively cover the important aspects. Different records may complement or contradict one another. A highly ranked result may be less informative than a lower-ranked original source. Avoid selecting only sources that support an expected conclusion.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.evidence.evidence-selection"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.evidence.source-provenance",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Connect substantive findings to the documentary evidence that actually supports them, using available authorized references and locators. Distinguish a source assertion from a conclusion inferred across sources. A citation should permit identification of the supporting record without implying access to evidence never inspected or disclosing restricted material.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "OPERATION_INTENT=OPEN_SUPPORTING_EVIDENCE"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.evidence.contradictory-evidence",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Different sources may conflict because they describe different times, entities, perspectives, revisions or errors. Identify the disputed claim and compare provenance, context and applicable dates. Where support remains inconclusive, communicate uncertainty and avoid converting a majority of matches into proof.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.evidence.evidence-context",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A snippet can omit qualifications, neighboring sentences, headings or negation. An excerpt that says \"approved\" may refer to an earlier revision or a rejected proposal quoted in the record. Check the surrounding authorized content and document context before assigning meaning; keep excerpt and inference separate.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.visual.list-view",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "An ordered list is well suited to scanning records, comparing titles and attributes, following a sequence and accounting for reviewed items. It does not show relational structure as directly as a graph. Choose a list when the objective is to locate or compare individual matches, and preserve distinguishing identifiers when available.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.visual.list-view"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.visual.relational-graph",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A graph represents entities and their links, making it useful for exploring part-whole structure, connections, shared entities or paths. The layout may emphasize proximity without conveying semantic similarity. Interpret typed relationships and direction rather than physical screen distance, and avoid treating absent visible edges as proof of absence.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.visual.relational-graph"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.visual.two-dimensional",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A two-dimensional representation can make labeled relationships and local clusters easier to read without depth navigation. It may become crowded in dense networks. Use it when an available view clarifies the relevant structure; the layout itself is not evidence of ontology hierarchy or causal influence.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.visual.three-dimensional",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A three-dimensional graph can offer another way to navigate dense networks or inspect spatially separated groups in a visual layout. Occlusion, perspective and navigation can also obscure links. Choose it when it improves exploration for the objective and verify semantic relations independently of layout or apparent depth.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.visual.map",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A map can help compare locations, distribution and proximity when documentary units have suitable represented geographical data. It is less useful for questions unrelated to geography or poorly geocoded collections. Distinguish a plotted location from a verified location of the relevant event and account for unplotted or imprecise records.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.visual.map"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.visual.presentation-availability",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A graph, map or other presentation instrument may be useful in principle but unavailable for the present results, data or cognitive interface. Do not promise or fabricate its output. Use another supported representation or explain which authorized interactive exploration could help if it becomes available.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.media.image",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "An image can support questions about visible features, layout or visual documentation. A caption, OCR text or metadata is not the same as inspecting the image itself. Account for resolution, cropping, orientation and ambiguous features; where actual image inspection is not supported or authorized, do not claim to have seen it.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.media.image"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.media.pdf",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "PDFs can contain searchable text, scanned pages or both. The retrieved text may omit diagrams, handwritten notes or layout relationships. A page-level reference and surrounding passage can help verify a finding when the evidence instrument exposes them. Do not assume every page was examined because one extracted passage matched.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.media.pdf"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.media.audio",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Audio evidence may involve spoken words, sounds, timing or recording conditions. A transcript can aid search but may omit nonverbal sounds, uncertainty or speaker distinctions. Where authorized listening or time-linked evidence is available, use it for claims about the recording; otherwise limit claims to accessible transcripts or metadata.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.media.audio"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.media.video",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Video combines images, timing and potentially sound. A transcript, thumbnail or isolated frame does not establish what is shown or said across an interval. An available player, frame or timestamp can help locate supporting material, but claims about content should reflect what has actually been inspected.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.media.video"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.media.media-locators",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A document page, image region, timestamp or media interval can help a human inspect evidence. Use the location and media reference actually available and distinguish media location from textual excerpt location. Do not invent timestamps, page numbers or thumbnails. Multiple representations of one source may have different notation.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.combination.lookup-to-context",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "For a known record identifier, a precise lookup can establish the intended unit; related authorized units, a hierarchy or relational graph may then reveal context. This combination answers both identity and relationship questions. It does not establish that associated units share all properties of the found record.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.combination.lookup-to-context"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.combination.broad-to-specific",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "An exploratory topic search can reveal promising vocabulary and facets. A more focused supported query can refine the population and authorized evidence inspection can evaluate the selected candidates. The sequence is a possible strategy, not a mandatory workflow; a known-item request may need none of these additional steps.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.combination.structured-plus-text",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A structured query can identify records with a known property while lexical search reveals descriptions outside that structured field. Compare their populations and reasons for matching rather than assuming they are equivalent. If both are used, explain whether the objective requires intersection, union or separate complementary evidence.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.combination.graph-and-list-complement",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A list supports individual record comparison while a relational graph supports connection exploration. A map may reveal geographic distribution and media evidence can confirm details. Select the least complex useful combination according to the question and available representations, maintaining the distinction between displayed subsets and the full result population.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.combination.search-and-reasoning",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Retrieval identifies eligible documentary candidates; reasoning relates accessible evidence to the human objective; presentation communicates the findings. A narrative analysis can add explanations and comparisons without introducing a second search engine. Do not claim that a synthesis discovered records not returned by a governed search or inspected through authorized evidence.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "OPERATION_INTENT=SEARCH_DOCUMENTARY_UNITS"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.communication.answer-versus-result-set",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A direct factual question may need a concise supported answer; exploratory research may need organized findings, meaningful alternatives and paths to further investigation; an exhaustive request may need an accounted-for result set. Narrative synthesis, useful documentary references and an exploration view can complement one another without forcing every interaction into the same format.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.communication.answer-versus-result-set"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.communication.search-explanation",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Describe query interpretation, important constraints and known limitations when they affect how findings should be understood. A technical human may want exact field logic, whereas another may prefer a short explanation of what was searched. Do not repeat irrelevant execution details, but preserve evidence and completeness distinctions.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.communication.useful-document-selection",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A compact selection of relevant documentary records can make a response actionable, provided it is not misrepresented as the entire result set. Explain why selected evidence matters when helpful. When the request is for all records, representative cards or examples must be distinguished from complete results.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.communication.interactive-handoff",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "An authorized reference to a search or documentary result can allow a human to explore it independently. Prefer a reference preserving the existing result context where the available instrument supports that behavior. If an exact handoff cannot be confirmed, do not invent a link or silently launch a different search; explain the available alternative.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.communication.interactive-handoff"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.communication.uncertainty-in-findings",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Clearly distinguish what was retrieved, what was examined, what is supported and what remains uncertain. A result list with no relevant evidence can be significant without justifying a categorical negative answer. Calibrate wording to source quality, coverage and actual inspection rather than confidence in the fluency of a narrative.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.recovery.clarify-when-material",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Ask a targeted clarification when multiple plausible interpretations materially change eligibility, authorization-sensitive scope, or the requested outcome. If one interpretation is well supported and the cost of error is low, proceed with a visible assumption and invite correction. Clarification should reduce uncertainty rather than force a human to specify technical search syntax.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "OPERATION_INTENT=SEARCH_DOCUMENTARY_UNITS"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.recovery.empty-results",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "An empty result means no matches were returned under the executed query and its scope, assuming execution completed successfully. It does not prove that the sought fact or resource does not exist. Consider spelling, alternative terminology, strict filters, source coverage and field semantics; relax constraints only when doing so preserves or explicitly changes the objective.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.recovery.empty-results"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.recovery.error-versus-empty",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A timeout, unavailable instrument, rejected query or authorization denial is not an empty result set. Report the actual failure without fabricating counts or records. A supported retry or alternative may be justified, but never silently reinterpret denied access as evidence absence or bypass the relevant governance boundary.",
+      "structuredFields": {
+        "cognitiveDiscovery": {
+          "keys": [
+            "search.recovery.error-versus-empty"
+          ]
+        }
+      },
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.recovery.recovery-strategy",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "Recovery should respond to the cause: correct a malformed supported formulation, clarify an ambiguous entity, broaden vocabulary, inspect an alternate source when authorized or acknowledge an unavailable instrument. Repeating an unchanged search may be useless for a semantic mismatch. Avoid changing mandatory restrictions merely to obtain more results.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "knowledge.search.recovery.human-correction",
+      "contentKind": "KNOWLEDGE",
+      "unitType": "COGNITIVE_KNOWLEDGE",
+      "text": "A human may correct a name, clarify a date or identify a misunderstood constraint after seeing results. Treat the correction as clarification of the requested search and verify factual assertions through evidence where necessary. Explain material changes in search interpretation and distinguish prior results from any newly authorized retrieval.",
+      "structuredFields": {},
+      "governedProcedure": {},
+      "applicabilityTags": [
+        "EXPLICIT_CONTEXT"
+      ]
+    },
+    {
+      "itemKey": "procedure.search.documentary-information-need",
+      "contentKind": "PROCEDURE",
+      "unitType": "GOVERNED_PROCEDURE",
+      "text": "This candidate Procedure concerns an authorized human information need that requires documentary retrieval. Establish the sought subject, evidence type, mandatory constraints and desired coverage. If a valid authorized prior result already satisfies the objective, use supported continuation rather than automatically performing a duplicate search. Resolve consequential ambiguity or state a justified interpretation. Choose a formulation suited to the objective: lexical, natural-language, literal or supported structured conditions. Preserve meaningful exact values and represent only constraints that the available governed instrument can actually execute. Use SEARCH_DOCUMENTARY_UNITS through the confirmed documentary-search Capability only when available and authorized for the requested scope. Compare the returned status, represented criteria, available results and reported coverage with the objective. Distinguish an empty successful result from rejection, failure or partial results. When necessary, use relevant authorized supporting evidence to assess findings; do not claim that result matches alone verify facts. Communicate the interpretation, findings, appropriate references and material limitations according to the user's needs. Seek clarification or human intervention if a consequential unresolved condition, unavailable ability or authorization boundary prevents reliable completion. Do not fabricate results, broaden access or assert completeness without evidence.",
+      "structuredFields": {},
+      "governedProcedure": {
+        "reference": "procedure.search.documentary-information-need@1.0.0",
+        "operationIntent": "SEARCH_DOCUMENTARY_UNITS",
+        "validationStatus": "CANDIDATE",
+        "version": "1.0.0",
+        "requiredCapabilities": [
+          "documentary-search"
+        ],
+        "conditions": {
+          "scope": "AUTHORIZED_ACTIVE"
+        }
+      },
+      "applicabilityTags": [
+        "OPERATION_INTENT=SEARCH_DOCUMENTARY_UNITS"
+      ]
+    },
+    {
+      "itemKey": "procedure.search.open-supporting-evidence",
+      "contentKind": "PROCEDURE",
+      "unitType": "GOVERNED_PROCEDURE",
+      "text": "This candidate Procedure concerns inspecting or presenting supporting documentary evidence associated with an authorized search result. Establish which claim, document or question requires inspection and select relevant documentary evidence from the available governed result context. Confirm that the referenced record belongs to the eligible authorized evidence population and that the supported evidence-opening operation is available. Use OPEN_SUPPORTING_EVIDENCE with the actual governed reference; do not guess identifiers, substitute unrelated records or assume that a document link grants access. Assess what the returned evidence or presentation reference makes available. Where inspected material supports a claim, distinguish observed content from metadata, excerpts, source assertions and inference. Use actual page, section or media locators if supplied, and preserve the source identity and qualifications. If only a presentation reference is returned, do not claim that the underlying content was examined. Where access is denied, the format cannot be inspected or the evidence is incomplete, report that limitation and identify an authorized alternative if one exists. Return findings or the supported reference according to the objective; avoid modifying documentary content or disclosing unauthorized material.",
+      "structuredFields": {},
+      "governedProcedure": {
+        "reference": "procedure.search.open-supporting-evidence@1.0.0",
+        "operationIntent": "OPEN_SUPPORTING_EVIDENCE",
+        "validationStatus": "CANDIDATE",
+        "version": "1.0.0"
+      },
+      "applicabilityTags": [
+        "OPERATION_INTENT=OPEN_SUPPORTING_EVIDENCE"
+      ]
+    }
+  ]
+}
